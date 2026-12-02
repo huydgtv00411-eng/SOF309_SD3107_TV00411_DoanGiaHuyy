@@ -1,2 +1,4 @@
-Đặt dữ liệu kiểm thử tại thư mục này.
-Ví dụ: file CSV chứa tài khoản kiểm thử (không dùng mật khẩu thật).
+username,password
+testuser1,Test123456
+testuser2,Test123456
+testuser3,Test123456
